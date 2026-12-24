@@ -1,6 +1,6 @@
 # Portfolio — Celina Catalano
 
-Portfolio estático en español para una Ingeniera en Sistemas. No requiere dependencias ni un servidor de aplicación.
+Portfolio estático en español para una profesional de sistemas y operaciones. No requiere dependencias ni un servidor de aplicación.
 
 ## Publicación
 
@@ -20,6 +20,10 @@ python -m http.server 8000
 
 Después visitá `http://localhost:8000`.
 
+## Privacidad y atribución
+
+El sitio publica únicamente el resumen profesional solicitado. No incluye datos de contacto privados, identificadores de credenciales, fechas personales ni información de pacientes. Los nombres de empresas se presentan como texto para identificar la trayectoria; no se copiaron logotipos oficiales. Los clientes y detalles de entornos no públicos se mantienen anonimizados.
+
 ## Personalización
 
-El contenido usa el nombre público de la cuenta de GitHub y describe intereses profesionales sin inventar historial laboral, certificaciones ni datos de contacto. Actualizá el texto de `index.html` y los enlaces de GitHub cuando quieras agregar esos datos.
+El contenido usa el nombre público de la cuenta de GitHub y resume el CV adjunto. La formación académica se expresa como cursada, sin atribuir títulos no indicados; los cursos se distinguen de certificaciones verificadas. Actualizá el texto de `index.html` y los enlaces de GitHub cuando quieras corregir o ampliar la información.
